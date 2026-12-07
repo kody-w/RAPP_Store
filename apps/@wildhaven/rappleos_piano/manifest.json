@@ -1,0 +1,23 @@
+{
+  "schema": "rapp-application/1.0",
+  "id": "rappleos_piano",
+  "name": "Piano",
+  "version": "0.1.0",
+  "publisher": "@wildhaven",
+  "manifest_name": "@wildhaven/rappleos_piano",
+  "kind": "rapplication",
+  "shape": "agent+ui",
+  "access": "private",
+  "private_repo": "kody-w/RAPP_Store_Private",
+  "summary": "A little piano: Pip writes a tune, you play it or your own.",
+  "category": "productivity",
+  "tags": [
+    "rapplication",
+    "rappleos",
+    "rappleos-stock"
+  ],
+  "agent": "singleton/piano_agent.py",
+  "ui": "ui/index.html",
+  "license": "Apache-2.0",
+  "quality_tier": "private"
+}

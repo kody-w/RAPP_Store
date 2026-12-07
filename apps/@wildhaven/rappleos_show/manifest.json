@@ -1,0 +1,23 @@
+{
+  "schema": "rapp-application/1.0",
+  "id": "rappleos_show",
+  "name": "Show",
+  "version": "0.1.0",
+  "publisher": "@wildhaven",
+  "manifest_name": "@wildhaven/rappleos_show",
+  "kind": "rapplication",
+  "shape": "agent+ui",
+  "access": "private",
+  "private_repo": "kody-w/RAPP_Store_Private",
+  "summary": "Slide decks: talks, pitches, lessons, made by chat and shown on screen.",
+  "category": "productivity",
+  "tags": [
+    "rapplication",
+    "rappleos",
+    "rappleos-stock"
+  ],
+  "agent": "singleton/show_agent.py",
+  "ui": "ui/index.html",
+  "license": "Apache-2.0",
+  "quality_tier": "private"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "rappleos_today",
+  "name": "Today",
+  "version": "0.1.0",
+  "publisher": "@wildhaven",
+  "summary": "Says what today's date is.",
+  "category": "productivity",
+  "tags": [
+    "has-ui",
+    "private",
+    "rappleos",
+    "rappleos-stock",
+    "rapplication"
+  ],
+  "access": "private",
+  "private_repo": "kody-w/RAPP_Store_Private",
+  "singleton_filename": "today_agent.py",
+  "singleton_url": "https://raw.githubusercontent.com/kody-w/RAPP_Store_Private/main/apps/@wildhaven/rappleos_today/singleton/today_agent.py",
+  "singleton_sha256": "b30727ccbc2b7270206c7cfd0dc4bc3d73a6a522a45db957229d3cd92ea9d59b",
+  "ui_url": "https://raw.githubusercontent.com/kody-w/RAPP_Store_Private/main/apps/@wildhaven/rappleos_today/ui/index.html",
+  "ui_sha256": "e9338c9dfa40b7a642bdaec2ca9b9cc23669ba25f2517712e879a7c1cd818a94",
+  "tagline": "A stock program from Pip's computer (RappleOS): by voice, by chat, or on its own screen.",
+  "manifest_name": "@wildhaven/rappleos_today",
+  "license": "Apache-2.0",
+  "quality_tier": "private",
+  "ui_filename": "index.html",
+  "access_note": "Source files live in kody-w/RAPP_Store_Private. Unauthenticated raw fetches return HTTP 404. With a PAT scoped for read on the private repo, every URL returns 200 and the rapp installs normally.",
+  "auth_hint": "gh auth token  \u2192  curl -H \"Authorization: Bearer $TOKEN\" <singleton_url>"
+}

@@ -6,7 +6,7 @@ Rules for agents: verify `singleton_sha256` before saving; never ask for passwor
 
 ## Start here
 - [Machine endpoints](https://kody-w.github.io/RAPP_Store/api/v1/ai.json): every URL in this list, as JSON
-- [Catalog](https://kody-w.github.io/RAPP_Store/index.json): all 23 rapplications with download URLs and fingerprints
+- [Catalog](https://kody-w.github.io/RAPP_Store/index.json): all 36 rapplications with download URLs and fingerprints
 - [Sessions](https://kody-w.github.io/RAPP_Store/api/v1/sessions.json): 7 short sessions with prompts that get a new agent productive
 - [Spec](https://kody-w.github.io/RAPP_Store/SPEC.md): the bundle format, the validator rules, and how to submit
 
@@ -43,6 +43,19 @@ Rules for agents: verify `singleton_sha256` before saving; never ask for passwor
 - [RAPP Rewind](https://kody-w.github.io/RAPP_Store/api/v1/rapplication/rapp_rewind.json): Native macOS searchable screen memory with explicit Start/Pause/Stop, app-owned ScreenCaptureKit, on-device Vision OCR, and local SQLite FTS5. Capture, OCR, indexing, and search stay on this Mac; optional RAPP host integration is separate.
 - [RAPP Shot](https://kody-w.github.io/RAPP_Store/api/v1/rapplication/rapp_shot.json): Native macOS screenshot capture, editable annotations and crop, local Vision OCR, and opaque credential redaction with review before copying or exporting. Detection is per line and can miss secrets; inspect the final preview. Optional Python adapters integrate an already-installed app or legacy CLI.
 - [RAPP Voice](https://kody-w.github.io/RAPP_Store/api/v1/rapplication/rapp_voice.json): Native macOS dictation with local whisper.cpp recognition, a weighted dictionary, app-aware cleanup, and safe insertion or manual-copy fallback. Optional cloud polish is off until explicitly consented.
+- [Calculator](https://kody-w.github.io/RAPP_Store/api/v1/rapplication/rappleos_calculator.json): Works out math exactly, so a sum is never guessed.
+- [Files](https://kody-w.github.io/RAPP_Store/api/v1/rapplication/rappleos_files.json): Finds any document, sheet or slide show by its name or the words inside it.
+- [Journal](https://kody-w.github.io/RAPP_Store/api/v1/rapplication/rappleos_journal.json): A daily check-in on how you feel, and a look back on the week.
+- [Learn New](https://kody-w.github.io/RAPP_Store/api/v1/rapplication/rappleos_learn_new.json): Teaches Pip a new ability from a description and its code.
+- [Piano](https://kody-w.github.io/RAPP_Store/api/v1/rapplication/rappleos_piano.json): A little piano: Pip writes a tune, you play it or your own.
+- [RappleNet](https://kody-w.github.io/RAPP_Store/api/v1/rapplication/rappleos_rapple_net.json): Pip's little web: opens and reads RAPP pages.
+- [RetroPlay](https://kody-w.github.io/RAPP_Store/api/v1/rapplication/rappleos_retroplay.json): A small game console: Patience, Snack Trail and Pebble Smash.
+- [Sheet](https://kody-w.github.io/RAPP_Store/api/v1/rapplication/rappleos_sheet.json): A spreadsheet with cells and sums. Pip fills and reads it by chat; you edit the same sheet on its screen.
+- [Show](https://kody-w.github.io/RAPP_Store/api/v1/rapplication/rappleos_show.json): Slide decks: talks, pitches, lessons, made by chat and shown on screen.
+- [Sketch](https://kody-w.github.io/RAPP_Store/api/v1/rapplication/rappleos_sketch.json): Drawings: Pip draws by chat, you draw with a finger, on the same picture.
+- [Timer](https://kody-w.github.io/RAPP_Store/api/v1/rapplication/rappleos_timer.json): Timers that ring: set one, see what is running, cancel one.
+- [Today](https://kody-w.github.io/RAPP_Store/api/v1/rapplication/rappleos_today.json): Says what today's date is.
+- [Write](https://kody-w.github.io/RAPP_Store/api/v1/rapplication/rappleos_write.json): Documents: letters, notes, plans. Pip writes and edits by chat; you edit the same document on its screen.
 - [SpineDAG](https://kody-w.github.io/RAPP_Store/api/v1/rapplication/spine_dag.json): Universal Directed-Acyclic-Graph analyser. Point it at any folder, code project, Excel workbook, JSON/YAML config, or block of prose; it builds the dependency graph, finds hubs, leaves, orphans, cycles, and the critical path, scores Spine Health 0-100, and returns Markdown with a Mermaid diagram, ASCII tree, and a <spine-dag-json> envelope a UI can render.
 - [Thoughtbox](https://kody-w.github.io/RAPP_Store/api/v1/rapplication/thoughtbox.json): Local-first reflection journal — append, list, search, tag, export, import. Stateless agent, workspace-backed state, portable JSON blob you control.
 - [Toaster](https://kody-w.github.io/RAPP_Store/api/v1/rapplication/toaster.json): Carry a capability between agent.py, SKILL.md, openclaw and openrappter without losing fidelity. Toast a raw skill so it gains a typed contract and becomes measurable, then soak it to prove it does not drift across conversion routes.

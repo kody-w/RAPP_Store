@@ -1,0 +1,23 @@
+{
+  "schema": "rapp-application/1.0",
+  "id": "rappleos_today",
+  "name": "Today",
+  "version": "0.1.0",
+  "publisher": "@wildhaven",
+  "manifest_name": "@wildhaven/rappleos_today",
+  "kind": "rapplication",
+  "shape": "agent+ui",
+  "access": "private",
+  "private_repo": "kody-w/RAPP_Store_Private",
+  "summary": "Says what today's date is.",
+  "category": "productivity",
+  "tags": [
+    "rapplication",
+    "rappleos",
+    "rappleos-stock"
+  ],
+  "agent": "singleton/today_agent.py",
+  "ui": "ui/index.html",
+  "license": "Apache-2.0",
+  "quality_tier": "private"
+}

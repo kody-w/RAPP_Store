@@ -1,0 +1,29 @@
+{
+  "id": "rappleos_piano",
+  "name": "Piano",
+  "version": "0.1.0",
+  "publisher": "@wildhaven",
+  "summary": "A little piano: Pip writes a tune, you play it or your own.",
+  "category": "productivity",
+  "tags": [
+    "has-ui",
+    "private",
+    "rappleos",
+    "rappleos-stock",
+    "rapplication"
+  ],
+  "access": "private",
+  "private_repo": "kody-w/RAPP_Store_Private",
+  "singleton_filename": "piano_agent.py",
+  "singleton_url": "https://raw.githubusercontent.com/kody-w/RAPP_Store_Private/main/apps/@wildhaven/rappleos_piano/singleton/piano_agent.py",
+  "singleton_sha256": "76f06c21443dbd07421c5f26c5007bf87346040aab23fa590874f2021a175473",
+  "ui_url": "https://raw.githubusercontent.com/kody-w/RAPP_Store_Private/main/apps/@wildhaven/rappleos_piano/ui/index.html",
+  "ui_sha256": "8d67e2fe8ad6871f3795657ccef0cf87d5d78a2303385026fee8b8176ee511ba",
+  "tagline": "A stock program from Pip's computer (RappleOS): by voice, by chat, or on its own screen.",
+  "manifest_name": "@wildhaven/rappleos_piano",
+  "license": "Apache-2.0",
+  "quality_tier": "private",
+  "ui_filename": "index.html",
+  "access_note": "Source files live in kody-w/RAPP_Store_Private. Unauthenticated raw fetches return HTTP 404. With a PAT scoped for read on the private repo, every URL returns 200 and the rapp installs normally.",
+  "auth_hint": "gh auth token  \u2192  curl -H \"Authorization: Bearer $TOKEN\" <singleton_url>"
+}
