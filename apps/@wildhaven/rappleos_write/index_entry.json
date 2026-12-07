@@ -1,0 +1,29 @@
+{
+  "id": "rappleos_write",
+  "name": "Write",
+  "version": "0.1.0",
+  "publisher": "@wildhaven",
+  "summary": "Documents: letters, notes, plans. Pip writes and edits by chat; you edit the same document on its screen.",
+  "category": "productivity",
+  "tags": [
+    "has-ui",
+    "private",
+    "rappleos",
+    "rappleos-stock",
+    "rapplication"
+  ],
+  "access": "private",
+  "private_repo": "kody-w/RAPP_Store_Private",
+  "singleton_filename": "write_agent.py",
+  "singleton_url": "https://raw.githubusercontent.com/kody-w/RAPP_Store_Private/main/apps/@wildhaven/rappleos_write/singleton/write_agent.py",
+  "singleton_sha256": "20ee1283638522e52bf7b929972d28b7ef2956830d8b4ec56056ca0ec7e9567e",
+  "ui_url": "https://raw.githubusercontent.com/kody-w/RAPP_Store_Private/main/apps/@wildhaven/rappleos_write/ui/index.html",
+  "ui_sha256": "5ea346cbea1538d1623adf790f783a97e627bc4a33b2d011c0e96e2e19836538",
+  "tagline": "A stock program from Pip's computer (RappleOS): by voice, by chat, or on its own screen.",
+  "manifest_name": "@wildhaven/rappleos_write",
+  "license": "Apache-2.0",
+  "quality_tier": "private",
+  "ui_filename": "index.html",
+  "access_note": "Source files live in kody-w/RAPP_Store_Private. Unauthenticated raw fetches return HTTP 404. With a PAT scoped for read on the private repo, every URL returns 200 and the rapp installs normally.",
+  "auth_hint": "gh auth token  \u2192  curl -H \"Authorization: Bearer $TOKEN\" <singleton_url>"
+}

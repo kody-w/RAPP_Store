@@ -1,0 +1,29 @@
+{
+  "id": "rappleos_sketch",
+  "name": "Sketch",
+  "version": "0.1.0",
+  "publisher": "@wildhaven",
+  "summary": "Drawings: Pip draws by chat, you draw with a finger, on the same picture.",
+  "category": "productivity",
+  "tags": [
+    "has-ui",
+    "private",
+    "rappleos",
+    "rappleos-stock",
+    "rapplication"
+  ],
+  "access": "private",
+  "private_repo": "kody-w/RAPP_Store_Private",
+  "singleton_filename": "sketch_agent.py",
+  "singleton_url": "https://raw.githubusercontent.com/kody-w/RAPP_Store_Private/main/apps/@wildhaven/rappleos_sketch/singleton/sketch_agent.py",
+  "singleton_sha256": "af130ff71fc330f3d4438ab71e2f0a14fe4424fb408cedcfa61875f8f7465868",
+  "ui_url": "https://raw.githubusercontent.com/kody-w/RAPP_Store_Private/main/apps/@wildhaven/rappleos_sketch/ui/index.html",
+  "ui_sha256": "14d90fe61845d1cabed571635c11fc379607ff49d57d517121bdd5244c5e4aa0",
+  "tagline": "A stock program from Pip's computer (RappleOS): by voice, by chat, or on its own screen.",
+  "manifest_name": "@wildhaven/rappleos_sketch",
+  "license": "Apache-2.0",
+  "quality_tier": "private",
+  "ui_filename": "index.html",
+  "access_note": "Source files live in kody-w/RAPP_Store_Private. Unauthenticated raw fetches return HTTP 404. With a PAT scoped for read on the private repo, every URL returns 200 and the rapp installs normally.",
+  "auth_hint": "gh auth token  \u2192  curl -H \"Authorization: Bearer $TOKEN\" <singleton_url>"
+}

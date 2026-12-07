@@ -1,7 +1,7 @@
 {
   "schema": "rapp-store-registry/1.0",
   "spec": "rapp-static-api/1.1",
-  "generated": "2026-11-03T16:53:50Z",
+  "generated": "2026-12-07T22:33:35Z",
   "pages": "https://kody-w.github.io/RAPP_Store/",
   "raw": "https://raw.githubusercontent.com/kody-w/RAPP_Store/main/",
   "summary": {
@@ -11,33 +11,33 @@
   "entries": [
     {
       "name": "llms.txt",
-      "sha256": "a5c1f747e0d0f8a927066d1355be27e9c95291cc3741a5e7b97410e8e101531e",
-      "sha8": "a5c1f747e0d0",
-      "bytes": 11553,
+      "sha256": "6645af58b5ee94d80176f3eed60b2d3d95fe8a4b081eac8b65322e917ded90f7",
+      "sha8": "6645af58b5ee",
+      "bytes": 13598,
       "url": "https://kody-w.github.io/RAPP_Store/llms.txt",
       "raw": "https://raw.githubusercontent.com/kody-w/RAPP_Store/main/llms.txt",
-      "pinned": "https://kody-w.github.io/RAPP_Store/versions/llms.txt/a5c1f747e0d0.txt"
+      "pinned": "https://kody-w.github.io/RAPP_Store/versions/llms.txt/6645af58b5ee.txt"
     },
     {
       "name": "llms-full.txt",
-      "sha256": "6fe8b7e7f1c1bf2ace1ef37a355b6d245f417b844fb00e56b5be53b3b4537aa9",
-      "sha8": "6fe8b7e7f1c1",
-      "bytes": 16503,
+      "sha256": "89edb81202e26eeb77c343f14764f7cef84847e36f05b7019e77106393680add",
+      "sha8": "89edb81202e2",
+      "bytes": 18548,
       "url": "https://kody-w.github.io/RAPP_Store/llms-full.txt",
       "raw": "https://raw.githubusercontent.com/kody-w/RAPP_Store/main/llms-full.txt"
     },
     {
       "name": "index.json",
-      "sha256": "3dcbe9e479ec5a6d63cfacbe2af1cad4245b5794b34d50315bfe08a2d3c10892",
-      "sha8": "3dcbe9e479ec",
-      "bytes": 117294,
+      "sha256": "cabba132f4187f300cde06ace5891dddf478d870546df2ed6be0aa889f5de0a6",
+      "sha8": "cabba132f418",
+      "bytes": 137379,
       "url": "https://kody-w.github.io/RAPP_Store/index.json",
       "raw": "https://raw.githubusercontent.com/kody-w/RAPP_Store/main/index.json"
     },
     {
       "name": "api/v1/ai.json",
-      "sha256": "b49169b49a226d037800374b421eb82756f0af4da4ccfb7f136fe7ad7446082c",
-      "sha8": "b49169b49a22",
+      "sha256": "1db49b49bd793d962988f14330f35f4d38c53e59545256998e06da889ed08460",
+      "sha8": "1db49b49bd79",
       "bytes": 1418,
       "url": "https://kody-w.github.io/RAPP_Store/api/v1/ai.json",
       "raw": "https://raw.githubusercontent.com/kody-w/RAPP_Store/main/api/v1/ai.json"

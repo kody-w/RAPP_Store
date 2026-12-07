@@ -1,0 +1,29 @@
+{
+  "id": "rappleos_sheet",
+  "name": "Sheet",
+  "version": "0.1.0",
+  "publisher": "@wildhaven",
+  "summary": "A spreadsheet with cells and sums. Pip fills and reads it by chat; you edit the same sheet on its screen.",
+  "category": "productivity",
+  "tags": [
+    "has-ui",
+    "private",
+    "rappleos",
+    "rappleos-stock",
+    "rapplication"
+  ],
+  "access": "private",
+  "private_repo": "kody-w/RAPP_Store_Private",
+  "singleton_filename": "sheet_agent.py",
+  "singleton_url": "https://raw.githubusercontent.com/kody-w/RAPP_Store_Private/main/apps/@wildhaven/rappleos_sheet/singleton/sheet_agent.py",
+  "singleton_sha256": "7dcd5773c50fb29da0ffcf146c402a5e1a3e7c11c95f9a044bd636a83f5cdee3",
+  "ui_url": "https://raw.githubusercontent.com/kody-w/RAPP_Store_Private/main/apps/@wildhaven/rappleos_sheet/ui/index.html",
+  "ui_sha256": "504700cc2ca26b8a1f365380cf8cd0008610d78ec0a6950a85cccae8ac5dcfd8",
+  "tagline": "A stock program from Pip's computer (RappleOS): by voice, by chat, or on its own screen.",
+  "manifest_name": "@wildhaven/rappleos_sheet",
+  "license": "Apache-2.0",
+  "quality_tier": "private",
+  "ui_filename": "index.html",
+  "access_note": "Source files live in kody-w/RAPP_Store_Private. Unauthenticated raw fetches return HTTP 404. With a PAT scoped for read on the private repo, every URL returns 200 and the rapp installs normally.",
+  "auth_hint": "gh auth token  \u2192  curl -H \"Authorization: Bearer $TOKEN\" <singleton_url>"
+}

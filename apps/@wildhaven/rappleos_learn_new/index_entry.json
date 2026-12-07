@@ -1,0 +1,29 @@
+{
+  "id": "rappleos_learn_new",
+  "name": "Learn New",
+  "version": "0.1.0",
+  "publisher": "@wildhaven",
+  "summary": "Teaches Pip a new ability from a description and its code.",
+  "category": "productivity",
+  "tags": [
+    "has-ui",
+    "private",
+    "rappleos",
+    "rappleos-stock",
+    "rapplication"
+  ],
+  "access": "private",
+  "private_repo": "kody-w/RAPP_Store_Private",
+  "singleton_filename": "learn_new_agent.py",
+  "singleton_url": "https://raw.githubusercontent.com/kody-w/RAPP_Store_Private/main/apps/@wildhaven/rappleos_learn_new/singleton/learn_new_agent.py",
+  "singleton_sha256": "aa44a943b1d8e5e175b7e133df754930e5d7746ca37d4dc030850adc9209d176",
+  "ui_url": "https://raw.githubusercontent.com/kody-w/RAPP_Store_Private/main/apps/@wildhaven/rappleos_learn_new/ui/index.html",
+  "ui_sha256": "64f24936391f38bbd70230b8a81e72b9dcf548395c2ad30eee931f7914237fbf",
+  "tagline": "A stock program from Pip's computer (RappleOS): by voice, by chat, or on its own screen.",
+  "manifest_name": "@wildhaven/rappleos_learn_new",
+  "license": "Apache-2.0",
+  "quality_tier": "private",
+  "ui_filename": "index.html",
+  "access_note": "Source files live in kody-w/RAPP_Store_Private. Unauthenticated raw fetches return HTTP 404. With a PAT scoped for read on the private repo, every URL returns 200 and the rapp installs normally.",
+  "auth_hint": "gh auth token  \u2192  curl -H \"Authorization: Bearer $TOKEN\" <singleton_url>"
+}

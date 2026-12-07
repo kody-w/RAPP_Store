@@ -1,0 +1,23 @@
+{
+  "schema": "rapp-application/1.0",
+  "id": "rappleos_sheet",
+  "name": "Sheet",
+  "version": "0.1.0",
+  "publisher": "@wildhaven",
+  "manifest_name": "@wildhaven/rappleos_sheet",
+  "kind": "rapplication",
+  "shape": "agent+ui",
+  "access": "private",
+  "private_repo": "kody-w/RAPP_Store_Private",
+  "summary": "A spreadsheet with cells and sums. Pip fills and reads it by chat; you edit the same sheet on its screen.",
+  "category": "productivity",
+  "tags": [
+    "rapplication",
+    "rappleos",
+    "rappleos-stock"
+  ],
+  "agent": "singleton/sheet_agent.py",
+  "ui": "ui/index.html",
+  "license": "Apache-2.0",
+  "quality_tier": "private"
+}

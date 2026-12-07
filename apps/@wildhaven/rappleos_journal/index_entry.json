@@ -1,0 +1,29 @@
+{
+  "id": "rappleos_journal",
+  "name": "Journal",
+  "version": "0.1.0",
+  "publisher": "@wildhaven",
+  "summary": "A daily check-in on how you feel, and a look back on the week.",
+  "category": "productivity",
+  "tags": [
+    "has-ui",
+    "private",
+    "rappleos",
+    "rappleos-stock",
+    "rapplication"
+  ],
+  "access": "private",
+  "private_repo": "kody-w/RAPP_Store_Private",
+  "singleton_filename": "journal_agent.py",
+  "singleton_url": "https://raw.githubusercontent.com/kody-w/RAPP_Store_Private/main/apps/@wildhaven/rappleos_journal/singleton/journal_agent.py",
+  "singleton_sha256": "865377df01c6e4c891bfbe2f7261c96777f41d1dfbf3b09ec33b0cf5338f886b",
+  "ui_url": "https://raw.githubusercontent.com/kody-w/RAPP_Store_Private/main/apps/@wildhaven/rappleos_journal/ui/index.html",
+  "ui_sha256": "4a0df7aaddb4a87ee3c61d2ac1a3d3e782778bf7438fa3af40fc6b4437b7db74",
+  "tagline": "A stock program from Pip's computer (RappleOS): by voice, by chat, or on its own screen.",
+  "manifest_name": "@wildhaven/rappleos_journal",
+  "license": "Apache-2.0",
+  "quality_tier": "private",
+  "ui_filename": "index.html",
+  "access_note": "Source files live in kody-w/RAPP_Store_Private. Unauthenticated raw fetches return HTTP 404. With a PAT scoped for read on the private repo, every URL returns 200 and the rapp installs normally.",
+  "auth_hint": "gh auth token  \u2192  curl -H \"Authorization: Bearer $TOKEN\" <singleton_url>"
+}

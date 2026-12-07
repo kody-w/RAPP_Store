@@ -1,0 +1,29 @@
+{
+  "id": "rappleos_retroplay",
+  "name": "RetroPlay",
+  "version": "0.1.0",
+  "publisher": "@wildhaven",
+  "summary": "A small game console: Patience, Snack Trail and Pebble Smash.",
+  "category": "productivity",
+  "tags": [
+    "has-ui",
+    "private",
+    "rappleos",
+    "rappleos-stock",
+    "rapplication"
+  ],
+  "access": "private",
+  "private_repo": "kody-w/RAPP_Store_Private",
+  "singleton_filename": "retroplay_agent.py",
+  "singleton_url": "https://raw.githubusercontent.com/kody-w/RAPP_Store_Private/main/apps/@wildhaven/rappleos_retroplay/singleton/retroplay_agent.py",
+  "singleton_sha256": "0e0c4574a6c8bb58561cc23ef155a1aae6f737ebdf29bebbe07f906a32f62955",
+  "ui_url": "https://raw.githubusercontent.com/kody-w/RAPP_Store_Private/main/apps/@wildhaven/rappleos_retroplay/ui/index.html",
+  "ui_sha256": "623f15b48dee79a976d3b819f9f952ab926a976acbd96d171df8687e7e5c31c2",
+  "tagline": "A stock program from Pip's computer (RappleOS): by voice, by chat, or on its own screen.",
+  "manifest_name": "@wildhaven/rappleos_retroplay",
+  "license": "Apache-2.0",
+  "quality_tier": "private",
+  "ui_filename": "index.html",
+  "access_note": "Source files live in kody-w/RAPP_Store_Private. Unauthenticated raw fetches return HTTP 404. With a PAT scoped for read on the private repo, every URL returns 200 and the rapp installs normally.",
+  "auth_hint": "gh auth token  \u2192  curl -H \"Authorization: Bearer $TOKEN\" <singleton_url>"
+}
